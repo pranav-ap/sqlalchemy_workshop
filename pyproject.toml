@@ -1,0 +1,11 @@
+[project]
+name = "sqlalchemy-workshop"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "notebook>=7.4.7",
+    "psycopg[binary]>=3.2.12",
+    "sqlalchemy>=2.0.44",
+    "sqlmodel>=0.0.27",
+]
